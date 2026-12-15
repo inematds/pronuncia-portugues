@@ -2,7 +2,7 @@
   "x": {
     "titulo": "A letra X",
     "opcoes": {"1": "ch (/ʃ/)", "2": "cs (/ks/)", "3": "z (/z/)", "4": "s (/s/)"},
-    "atalhos": {"ch": "1", "cs": "2", "z": "3", "s": "4"},
+    "atalhos": {"ch": "1", "sh": "1", "cs": "2", "ks": "2", "z": "3", "s": "4"},
     "dica": "Regras do X são tendências; muitas palavras se memorizam. Fonte: pesquisa.md, seção 1.",
     "itens": [
       {"palavra": "caixa", "resposta": "1", "nota": "x depois de ditongo"},

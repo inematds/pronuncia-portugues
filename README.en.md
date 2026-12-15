@@ -57,7 +57,7 @@ python3 kit/treino.py l           # drill for L at the end of a syllable
 python3 -I -m unittest discover -s tests   # 7 tests
 ```
 
-In the drill, answer with the sound number or its shortcut (`ch` = the "sh" sound, `cs` = "ks", `z`, `s` for X and `l`, `u` for L). Use `--n` to set the number of words and `--seed` to get a repeatable order.
+In the drill, answer with the sound number or its shortcut (`ch` or `sh`, `cs` or `ks`, `z`, `s` for X; `ch` is the "sh" sound and `l`, `u` for L). Use `--n` to set the number of words and `--seed` to get a repeatable order.
 
 ### Files
 

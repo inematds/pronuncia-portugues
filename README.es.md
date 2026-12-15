@@ -57,7 +57,7 @@ python3 kit/treino.py l           # práctica de la L al final de la sílaba
 python3 -I -m unittest discover -s tests   # 7 pruebas
 ```
 
-En la práctica, responde con el número del sonido o con el atajo (`ch` = el sonido "sh" de "show", no la ch del español; `cs`, `z` y `s` para la X, y `l` y `u` para la L). Usa `--n` para elegir cuántas palabras practicar y `--seed` para fijar el orden.
+En la práctica, responde con el número del sonido o con el atajo (`ch` o `sh` = el sonido "sh" de "show", no la ch del español; `cs` o `ks`, `z` y `s` para la X, y `l` y `u` para la L). Usa `--n` para elegir cuántas palabras practicar y `--seed` para fijar el orden.
 
 ### Archivos
 

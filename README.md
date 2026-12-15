@@ -57,7 +57,7 @@ python3 kit/treino.py l           # treino do L no fim da sílaba
 python3 -I -m unittest discover -s tests   # 7 testes
 ```
 
-No treino, responda com o número do som ou com a forma curta (no X: `ch`, `cs`, `z`, `s`; no L: `l`, `u`). Opções: `--n` (quantas palavras) e `--seed` (ordem fixa).
+No treino, responda com o número do som ou com a forma curta (no X: `ch` ou `sh`, `cs` ou `ks`, `z`, `s`; no L: `l`, `u`). Opções: `--n` (quantas palavras) e `--seed` (ordem fixa).
 
 ### Arquivos
 
