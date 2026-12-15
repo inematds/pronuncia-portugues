@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.codex.log
+# notas internas de produção e material de origem: ficam só na máquina
+CONTINUAR.md
+videos.md
+fonte/

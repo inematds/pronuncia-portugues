@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pronunciación del portugués — el método Escuchar, Agrupar, Repetir y Poner a Prueba</title>
+<meta name="description" content="La X en portugués tiene cuatro sonidos. Con el método Escuchar, Agrupar, Repetir y Poner a Prueba aprendes cuándo suele aparecer cada sonido, qué excepciones hay y qué cambia según la región. Incluye fuentes. Kit gratis.">
+<meta property="og:title" content="La X en portugués tiene cuatro sonidos: un método para dejar de adivinar">
+<meta property="og:description" content="Escuchar, Agrupar, Repetir y Poner a Prueba: cada regla explica qué suele pasar, qué excepciones hay y de dónde sale la información. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/pronuncia-portugues/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/pronuncia-portugues/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/pronuncia-portugues/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/pronuncia-portugues/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.scan .linha{margin:10px 0 0;font-size:.95rem}
+.scan .palavra{font:800 2.2rem Sora,sans-serif;margin:6px 0 14px;letter-spacing:.01em}
+.c-x .colunas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.c-x .col-x{display:flex;flex-direction:column;gap:6px;padding:10px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg);min-width:0}
+.c-x .col-x b{font:800 1.3rem Sora,sans-serif;color:var(--amb)}
+.c-x .col-x small{color:var(--mut);font-size:.75rem;margin-top:-4px}
+.c-x .col-x span{font:600 .9rem Sora,sans-serif;padding:4px 6px;border-radius:8px;background:var(--card);overflow-wrap:anywhere}
+.c-x .col-x span.exc{outline:2px solid #ef4444}
+.c-x .col-x em{font-style:normal;font:700 .72rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#4ade80}
+.c-x .col-x em.dec{color:#f87171}
+.c-s .regiao{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin:8px 0}
+.c-s .regiao b{font:700 .9rem Sora,sans-serif}
+.c-s .regiao span{grid-row:span 2;font:800 1.4rem Sora,sans-serif}
+.c-s .regiao small{color:var(--mut);font-size:.8rem}
+.c-s i,.c-td i{font-style:normal;color:var(--amb)}
+.c-td .trocas p{display:grid;grid-template-columns:5.5em 1.6em 1fr;align-items:center;margin:8px 0;font:700 1.15rem Sora,sans-serif}
+.c-td .trocas .seta{color:var(--mut)}
+.c-td .trocas .de{color:var(--mut)}
+.c-td .trocas p.cur .para{transform:scale(1.08);display:inline-block}
+.c-l .palavra{font-size:2.8rem}
+.c-l .letra-l{display:inline-block;opacity:1}
+.c-l .letra-l.on{text-decoration:line-through;text-decoration-color:#ef4444;color:var(--mut)}
+.c-l .letra-u{color:var(--amb)}
+.c-l .igual{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font:800 1.5rem Sora,sans-serif}
+.c-l .igual span{color:var(--amb)}
+.c-l .igual small{font:400 .85rem Inter,sans-serif;color:var(--mut);flex-basis:100%}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🗣️ Pronunciación del portugués</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">4 situaciones</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Pronunciación</span> <span class="esp">Escuchar, agrupar, repetir y poner a prueba: el método para pronunciar el portugués de Brasil</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Una X, cuatro sonidos.</span> <span class="l">La regla solo orienta.</span> <span class="l">Practicas de oído.</span></span>
+</h1>
+<p class="lead">Caixa, táxi, exame, próximo: quien aprende portugués ve la X y trata de adivinar cómo suena. Quien enseña no tiene una sola regla para explicarlo. El método muestra cuándo suele aparecer cada sonido, distingue las excepciones de las variantes regionales y te ayuda a practicar de oído. Cada regla incluye su fuente.</p>
+</div>
+<figure class="f2"><img alt="Banner: la X tiene cuatro sonidos. Escuchar, agrupar, repetir y poner a prueba. Caixa, táxi, exame, próximo." height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
+<a class="btn ghost" href="#jeitos">Ver las 4 situaciones</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis y de acceso abierto: fichas para leer en el navegador y una práctica que puedes hacer en tu computadora.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Cada regla incluye su fuente. Si la investigación no encontró una fuente, la ficha lo indica.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>4 de 7 módulos listos. Las 7 pruebas de la práctica se superaron el 15 de diciembre de 2026.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Micrófono, audífonos y tres tarjetas con la letra X" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">En una frase</p>
+<p class="frase"><strong>Quieres entender por qué la X de "caixa" suena distinto a la de "táxi" y practicar hasta acertar sin pensarlo.</strong> Este kit gratuito trae tres cosas:</p>
+<ul class="tres-j">
+<li>el método de 4 pasos: escuchar la palabra, agrupar por sonido, repetir en voz alta y poner a prueba lo aprendido;</li>
+<li>4 fichas: la letra X, la S al final de la sílaba, la T y la D antes de "i" y la L al final de la sílaba;</li>
+<li>un ejercicio a ciegas con la X y la L: ves la palabra, eliges el sonido y compruebas si acertaste.</li>
+</ul>
+<p class="mut">El kit es para el portugués de Brasil. Todavía falta verificar en el diccionario los módulos de la R, de las vocales abiertas y cerradas y de las vocales nasales.</p>
+<h2 style="margin-top:44px">Por qué hablamos de tendencias</h2>
+<p class="sub">Una misma letra puede tener varios sonidos. Muchas veces, ninguna regla sirve para todas las palabras. Según las fuentes consultadas, los sonidos de la X son difíciles de resumir en reglas y hay que memorizar algunas palabras. Por eso, el método te muestra primero lo más común (la tendencia) y luego las excepciones. También te avisa cuando el sonido varía según la región.</p>
+
+<p class="analogia"><b>Como en el día a día:</b> el pronóstico del tiempo. Si dicen "Es probable que llueva por la tarde", llevar un paraguas tiene sentido aunque quizá ni llueva. Con los sonidos pasa lo mismo. La tendencia te ayuda a acertar en la mayoría de las palabras. Las excepciones se aprenden una por una.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quién</p>
+<h2>Es para ti si…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Una profesora sonriente señala una X dibujada en el pizarrón" class="quem-img" height="507" loading="lazy" src="../assets/quem-professor.jpg" width="760"/>
+<h3>Enseñas portugués</h3>
+<p>A estudiantes extranjeros o en la escuela. Cuando un estudiante pregunta «¿por qué es así?», quieres darle una respuesta honesta: qué suele pasar, cuál es la excepción y de dónde sale la explicación. Sin prometer una regla que no existe.</p>
+<p class="usa">Usa: el método, las fichas y el plan semanal</p></article>
+<article class="pub"><img alt="Un estudiante con audífonos repite una palabra en voz alta frente a su cuaderno" class="quem-img" height="507" loading="lazy" src="../assets/quem-aluno.jpg" width="760"/>
+<h3>Aprendes portugués</h3>
+<p>Lees «exame» y no sabes si la X suena como «z» o como «cs». Quieres entrenar el oído y saber qué hay que memorizar y qué cambia según la región.</p>
+<p class="usa">Usa: las fichas y la práctica a ciegas</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner: pronunciación del portugués. Escuchar, agrupar, repetir, poner a prueba. La letra X, S al final de la sílaba, T y D antes de i, L al final de la sílaba, práctica sin pistas y fuente de cada regla." height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Cómo funciona</p>
+<h2>El método en 4 pasos: Escuchar, Agrupar, Repetir, Poner a prueba</h2>
+<p class="sub">Sirve para cualquier letra que cambie de sonido. Los tres primeros pasos los haces por tu cuenta. En el cuarto, el kit revisa tus respuestas.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Escuchar</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Escucha cómo pronuncia la palabra alguien que habla portugués, sin leerla. Fíjate en el sonido antes de pensar en la regla.</p></div>
+<p class="porque"><span>Por qué</span> Si lees primero, es fácil pronunciar la palabra tal como se escribe. El kit todavía no tiene audio. Puedes escuchar a un profesor, a un amigo que hable portugués o usar un video que elijas.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Agrupar</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Agrupa las palabras por su sonido (caixa, peixe y enxame por un lado, exame y exemplo por otro). Después, busca qué tienen en común.</p></div>
+<p class="porque"><span>Por qué</span> Cada grupo te ayuda a ver qué suele pasar. Si una palabra queda fuera, apréndela como excepción.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>Repetir</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Di la palabra en voz alta, primero despacio y luego a ritmo normal. Graba tu voz y compara tu pronunciación con la que escuchaste.</p></div>
+<p class="porque"><span>Por qué</span> Al escuchar tu grabación, puedes notar qué sonidos todavía pronuncias de forma distinta.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>Poner a prueba</h3></header>
+<div class="quem"><span class="tag prog">El programa</span><p>Muestra la palabra escrita, sin pistas. Elige el sonido por su número o su forma corta (ch, cs, z, s). El programa te dice en el momento si acertaste y te muestra la regla o la excepción de esa palabra. Al final, te muestra las palabras en las que te equivocaste.</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Vuelve al paso 2 solo con las palabras en las que te equivocaste.</p></div>
+<p class="porque"><span>Por qué</span> Practicas sin pistas, como en el día a día. Ves la palabra sin escucharla y descubres si ya sabes cómo suena.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Las 4 situaciones</p>
+<h2>Cuatro situaciones en las que una misma letra cambia de sonido</h2>
+<p class="sub">Cada animación usa los ejemplos de su ficha. Para mostrar cómo suenan las letras, los comparamos con sonidos conocidos (el "sh" del inglés "show"; la "z" sonora, como el zumbido "zzz" de una abeja). Las palabras de ejemplo quedan en portugués. Los símbolos fonéticos solo aparecen en las fichas.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan c-x" data-cena="6" data-ms="900"><div class="ctl"><span>Palabras con X agrupadas por sonido</span><button data-btn="" type="button">Pausar</button></div>
+<div class="colunas">
+<div class="col-x"><b>sh</b><small>de "show"</small><span data-at="1">caixa</span><span data-at="1">peixe</span><span data-at="1">enxame</span><em data-at="1">tendencia</em></div>
+<div class="col-x"><b>z</b><small>zumbido "zzz"</small><span data-at="2">exame</span><span data-at="2">exemplo</span><span data-at="2">exército</span><em data-at="2">tendencia</em></div>
+<div class="col-x"><b>cs</b><small>de "taxi"</small><span data-at="3">táxi</span><span data-at="3">fixo</span><span data-at="3">axila</span><em class="dec" data-at="3">memoriza</em></div>
+<div class="col-x"><b>s</b><small>de "sapo"</small><span data-at="4">próximo</span><span data-at="4">máximo</span><span class="exc" data-at="5">trouxe</span><em class="dec" data-at="4">memoriza</em></div>
+</div>
+<p class="linha" data-at="5"><b>trouxe</b> tiene un diptongo antes de la X, igual que "caixa", pero suena como "s". Es la excepción.</p>
+<p class="linha" data-at="6">En el kit puedes practicar con 16 palabras con X.</p>
+</div>
+<div class="jl-txt">
+<p class="num">Situación 1</p>
+<h3>La letra X</h3>
+<p class="bom">Tiene cuatro sonidos. Solo dos siguen una tendencia clara.</p>
+<p>La X suena como el "sh" del inglés "show" después de un diptongo (caixa, peixe), después de "en-" (enxame) y al principio de la palabra (xarope). Suena como "z" sonora en "ex-" cuando le sigue una vocal (exame, exemplo). Los sonidos "cs" (táxi, fixo) y "s" (próximo, máximo) no tienen una regla clara. Hay que memorizar cada palabra.</p>
+<p class="analogia"><b>Como en el día a día:</b> los nombres de las calles de una ciudad. Muchos siguen la lógica del barrio, pero algunos solo se aprenden al pasar por esas calles.</p>
+<ul class="chips"><li>2 tendencias, 2 listas para memorizar</li><li>excepción "trouxe"</li><li>práctica en el kit</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan c-s" data-cena="4" data-ms="1000"><div class="ctl"><span>La misma palabra en dos regiones</span><button data-btn="" type="button">Pausar</button></div>
+<p class="palavra" data-at="1">pasto</p>
+<div class="regiao" data-at="2"><b>Rio de Janeiro, Recife</b><span>"pa<i>sh</i>to"</span><small>la S suena como "sh"</small></div>
+<div class="regiao" data-at="3"><b>São Paulo y la mayoría de las regiones</b><span>"pa<i>s</i>to"</span><small>la S suena como "s"</small></div>
+<p class="linha" data-at="4">Ante una vocal, en casi todo Brasil la S suena como "z" sonora. Por eso, <b>os ovos</b> suena como "oz ovos", con la "z" sonora.</p>
+</div>
+<div class="jl-txt">
+<p class="num">Situación 2</p>
+<h3>La S al final de la sílaba</h3>
+<p class="bom">Cambia según la región. Las dos formas son correctas.</p>
+<p>En Rio de Janeiro y en parte del noreste, como en Recife, la S suena como "sh" antes de una consonante o al final de una palabra. Así, "pasto" suena como "pashto". En São Paulo y en la mayoría de las demás regiones, suena como "s". Si la siguiente palabra empieza con vocal, la S final suena como "z" sonora en casi todo el país.</p>
+<p class="analogia"><b>Como en el día a día:</b> el nombre del pan en cada ciudad. Cambia de un lugar a otro y todos los nombres son válidos. La pregunta es dónde lo vas a usar.</p>
+<ul class="chips"><li>variación regional</li><li>"os ovos" suena como "oz ovos", con la "z" sonora</li><li>aún sin práctica en el kit</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan c-td" data-cena="5" data-ms="850"><div class="ctl"><span>Cómo cambia el sonido de "ti" y "di"</span><button data-btn="" type="button">Pausar</button></div>
+<div class="trocas">
+<p data-at="1"><span class="de">tia</span><span class="seta">→</span><span class="para">"<i>tch</i>ia"</span></p>
+<p data-at="2"><span class="de">dia</span><span class="seta">→</span><span class="para">"<i>dj</i>ia"</span></p>
+<p data-at="3"><span class="de">leite</span><span class="seta">→</span><span class="para">"lei<i>tch</i>i"</span></p>
+<p data-at="4"><span class="de">onde</span><span class="seta">→</span><span class="para">"on<i>dj</i>i"</span></p>
+</div>
+<p class="linha" data-at="5">Cuando la "e" final suena como "i", también cambia el sonido de la T y la D.</p>
+</div>
+<div class="jl-txt">
+<p class="num">Situación 3</p>
+<h3>La T y la D antes de "i"</h3>
+<p class="bom">En la mayor parte de Brasil, "ti" suena como "tchi" y "di" suena como "dji".</p>
+<p>También pasa cuando la "e" final suena como "i". Por ejemplo, "leite" suena como "leitchi" y "onde" suena como "ondji". La fuente transcribe "presidente". "Tia", "dia", "leite" y "onde" ilustran la regla. Esta pronunciación surgió en Rio de Janeiro y es común en varios dialectos. Hay regiones donde se habla de otra forma, pero la investigación no encontró una fuente que indique cuáles son. En Portugal se pronuncia de otra forma.</p>
+<p class="analogia"><b>Como en el día a día:</b> un acento que nació en una ciudad y se extendió a otros lugares. Mucha gente habla así, aunque no todo el mundo.</p>
+<p class="mut fonte">Fuentes consultadas el 15 de diciembre de 2026 en Wikipedia en inglés (Brazilian Portuguese) y en portugués (Fonologia da língua portuguesa).</p>
+<ul class="chips"><li>mayor parte de Brasil</li><li>varía según la región</li><li>aún sin práctica en el kit</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan c-l" data-cena="4" data-ms="1000"><div class="ctl"><span>Cuando la L al final de la sílaba suena como "u"</span><button data-btn="" type="button">Pausar</button></div>
+<p class="palavra">Brasi<span class="letra-l" data-at="1">l</span><span class="letra-u" data-at="2">u</span></p>
+<p class="igual" data-at="3"><b>mal</b><span>=</span><b>mau</b><small>al hablar, terminan con el mismo sonido</small></p>
+<p class="linha" data-at="4">La L suena distinto en el extremo sur y en el dialecto caipira.</p>
+</div>
+<div class="jl-txt">
+<p class="num">Situación 4</p>
+<h3>La L al final de la sílaba</h3>
+<p class="bom">En la mayor parte de Brasil, la L al final de la sílaba suena como "u".</p>
+<p>"Brasil" suena como "Brasiu" y "mal" suena igual que "mau". Hay dos excepciones. En el extremo sur, el sonido de la L se parece más al de la L de "mala". También se pronuncia distinto en las regiones donde se habla el dialecto caipira. La fuente confirma la regla y transcribe "mau". "Brasil" y "mal" ilustran la regla.</p>
+<p class="analogia"><b>Como en el día a día:</b> piensa en la H de "hora". Lo que ves al leer y lo que oyes al hablar pueden ser distintos. Al final de la sílaba se escribe L y se oye "u".</p>
+<ul class="chips"><li>mayor parte de Brasil</li><li>excepciones en el extremo sur y en el dialecto caipira</li><li>práctica en el kit</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>La letra X</th><th>S al final de la sílaba</th><th>T y D antes de "i"</th><th>L al final de la sílaba</th></tr></thead>
+<tbody>
+<tr><th>Qué cambia</th><td>tiene cuatro sonidos, "sh", "z" sonora, "cs" y "s"</td><td>suena como "sh" ("pashto") o como "s" ("pasto")</td><td>suenan como "tch" y "dj"</td><td>suena como "u"</td></tr>
+<tr><th>¿Hay una tendencia?</th><td>solo para "sh" y "z" sonora. Con "cs" y "s", memoriza cada palabra</td><td>depende de la región</td><td>sí, en la mayor parte de Brasil</td><td>sí, en la mayor parte de Brasil</td></tr>
+<tr><th>Excepción o variación</th><td>la X de "trouxe" suena como "s"</td><td>Rio de Janeiro y Recife × São Paulo</td><td>varía según la región. En Portugal se pronuncia de otra forma</td><td>extremo sur y dialecto caipira</td></tr>
+<tr><th>Práctica en el kit</th><td>sí, 16 palabras</td><td>aún no</td><td>aún no</td><td>sí, 4 palabras</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Preguntas importantes</p>
+<h2>Dos preguntas antes de confiar en el kit</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>Entonces, ¿la X no tiene lógica?</h3>
+<p class="sub">Hay tendencias. Algunas palabras quedan fuera de las reglas, y el método te lo indica.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Lo que suele seguir un patrón</h3>
+<ul class="lista sim">
+<li><div><strong>"sh" después de un diptongo, después de "en-" y al inicio de una palabra</strong><span>caixa, peixe, enxame, xarope.</span></div></li>
+<li><div><strong>"z" sonora en "ex-" seguido de una vocal</strong><span>exame, exemplo, executar, exército.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que se aprende de memoria</h3>
+<ul class="lista">
+<li><div><strong>El sonido "cs"</strong><span>táxi, sexo, fixo, axila: sin una regla clara.</span></div></li>
+<li><div><strong>El sonido "s"</strong><span>próximo, máximo, auxílio: sin una regla clara.</span></div></li>
+<li><div><strong>La excepción</strong><span>"trouxe" se pronuncia "trousse", y "truxe" es incorrecto.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> piensa en el teclado del celular. Con el uso, el dedo va solo a cada letra. La tendencia te orienta al principio. La repetición hace el resto.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>¿Puedes aprender solo con el kit?</h3>
+<p class="sub">No. Es material de apoyo y todavía le falta el audio. También necesitas la guía de un profesor y escuchar a personas que hablan portugués.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Lo que incluye el kit</h3>
+<ul class="lista sim">
+<li><div><strong>El plan de práctica</strong><span>un método de 4 pasos y una situación para practicar cada semana.</span></div></li>
+<li><div><strong>Las 4 fichas</strong><span>tendencia, excepción, variación regional y lo que la investigación no pudo confirmar.</span></div></li>
+<li><div><strong>La práctica a ciegas</strong><span>ejercicios con la X y la L, con una lista de lo que debes repasar.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que todavía falta</h3>
+<ul class="lista">
+<li><div><strong>Audio de referencia</strong><span>una persona que habla portugués como lengua materna lo revisará antes de incluirlo.</span></div></li>
+<li><div><strong>Los módulos 5 a 7</strong><span>la R, las vocales abiertas y cerradas, y las vocales nasales. Falta verificarlas en un diccionario.</span></div></li>
+<li><div><strong>El mapa completo de las regiones</strong><span>faltan fuentes para algunas regiones.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> piensa en un libro de recetas. Te da las cantidades y los pasos. Con alguien a tu lado, aprendes a reconocer el punto del pastel al probarlo.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de empezar</p>
+<h2>Qué necesitas y qué no promete el kit</h2>
+<p class="sub"><strong>¿Solo quieres leer las fichas?</strong> Puedes abrirlas en el navegador desde el <a href="https://github.com/inematds/pronuncia-portugues/blob/main/kit/fichas.md" target="_blank" rel="noopener">repositorio del kit</a> (en portugués).</p>
+<div class="duas">
+<div class="bloco">
+<h3>Qué necesitas</h3>
+<ul class="lista sim">
+<li><div><strong>Alguien a quien escuchar.</strong><span>Puede ser un profesor, un amigo que hable portugués o alguien en un video. Es el paso 1 del método y el kit todavía no incluye audio.</span></div></li>
+<li><div><strong>Para practicar: una computadora con Python 3.</strong><span>Python es el lenguaje con el que se hizo el programa de práctica. Suele venir instalado en Linux y Mac. En Windows quizá tengas que instalarlo. Tu IA puede hacerlo si le das permiso. Se probó en Linux con Python 3.12 el 15 de diciembre de 2026.</span></div></li>
+<li><div><strong>Claude Code o Codex para hacerlo más fácil.</strong><span>Son asistentes de IA que leen archivos y ejecutan programas en tu computadora. Siempre te piden permiso. El kit es gratis y el asistente de IA usa tu suscripción.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué no promete el kit</h3>
+<ul class="lista">
+<li><div><strong>Una pronunciación perfecta sin profesor.</strong><span>Para afinar la pronunciación, tienes que escuchar a personas que hablan portugués.</span></div></li>
+<li><div><strong>Una regla que sirva para todas las palabras.</strong><span>Con la X, tienes que memorizar cuándo suena como "cs" y cuándo como "s".</span></div></li>
+<li><div><strong>Todos los acentos.</strong><span>El kit muestra la pronunciación principal y menciona que hay otra.</span></div></li>
+<li><div><strong>Los módulos del 5 al 7 por ahora.</strong><span>Las fichas de esos módulos se prepararán después de revisar las palabras en el diccionario.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">En la práctica</p>
+<h2>Para empezar, pega esta instrucción en tu IA</h2>
+<ol class="tres">
+<li><p>Abre Claude Code o Codex en una carpeta tuya.</p></li>
+<li><p>Pega la instrucción. La IA lee el kit y te explica el método y las 4 fichas con palabras sencillas.</p></li>
+<li><p>Di que sí y practica la letra X, una palabra a la vez. Al final, la IA te explica cada error según la tendencia o la excepción que indica la ficha.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Basta con copiarlo.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
+</div>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/pronuncia-portugues (el README, el metodo.md, el plano.md y el kit/fichas.md). Explícame con palabras sencillas el método Escuchar, Agrupar, Repetir y Ponerse a prueba, y las 4 fichas. Usa solo la información de las fichas y de la investigación del kit. Si las fichas indican que no se encontró una fuente confiable, dilo así y evita inventar reglas. Espera a que te diga que sí antes de instalar o cambiar algo. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que se completaron correctamente. Después, guíame en la práctica de la letra X con las palabras del kit (kit/palavras.json). Dame una palabra a la vez sin mostrarme la respuesta. Te diré el número del sonido y lo comprobarás con la clave de respuestas. Al final, explícame cada error según la tendencia o la excepción que indica la ficha y dime qué comando debo usar para repetir la práctica por mi cuenta.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>¿Solo quieres leer, sin instalar nada?</h3><p class="mut">Puedes abrir en el navegador <a href="https://github.com/inematds/pronuncia-portugues/blob/main/kit/fichas.md" target="_blank" rel="noopener">las 4 fichas</a> y el <a href="https://github.com/inematds/pronuncia-portugues/blob/main/plano.md" target="_blank" rel="noopener">plan de los 7 módulos</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador. El kit es una carpeta con las fichas y la práctica. Encuentras el repositorio en <a href="https://github.com/inematds/pronuncia-portugues" target="_blank" rel="noopener">github.com/inematds/pronuncia-portugues</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos de la práctica y de las pruebas están en el <a href="https://github.com/inematds/pronuncia-portugues/blob/main/README.es.md" target="_blank" rel="noopener">README</a>.</p></div>
+</div>
+</div></div></section>
+
+<!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Verificado con pruebas y fuentes</h2>
+<div class="numeros">
+<div class="numero"><b>7 de 7</b><span>pruebas de la práctica superadas el 15 de diciembre de 2026. Se probaron los datos de la X y la L, las respuestas correctas, incorrectas y escritas de otra forma, los casos conocidos de la X, una ronda completa, la lista de repaso y una situación que no existe.</span></div>
+<div class="numero"><b>16</b><span>palabras en la práctica de la X, que cubre los cuatro sonidos e incluye "trouxe" como excepción. La práctica de la L tiene 4 palabras.</span></div>
+<div class="numero"><b>4 de 7</b><span>módulos del plan con la ficha lista. Falta verificar los otros 3 en un diccionario.</span></div>
+<div class="numero"><b>15 de diciembre de 2026</b><span>es la fecha en que se leyeron las fuentes. Cada afirmación de la investigación indica si se leyó la fuente o si solo se consultó el resumen de un resultado de búsqueda.</span></div>
+</div>
+<p class="sub fonte">Fuentes: Ciberdúvidas da Língua Portuguesa, los artículos "X" y "Fonologia da língua portuguesa" de Wikipedia en portugués, "Portuguese phonology" y "Brazilian Portuguese" de Wikipedia en inglés, y Practice Portuguese. La lista completa está en la <a href="https://github.com/inematds/pronuncia-portugues/blob/main/pesquisa.md" target="_blank" rel="noopener">investigación del kit</a> (en portugués).</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Preguntas</p>
+<h2>Preguntas antes de empezar</h2>
+<div class="faq">
+<details><summary>¿Necesito saber fonética?</summary><p>No. La guía y la práctica comparan cada sonido con una palabra que ya conoces, como el sonido "sh" de "show". Los símbolos fonéticos solo aparecen en las fichas, junto a los ejemplos.</p></details>
+<details><summary>¿Cuesta algo?</summary><p>El kit es gratuito y abierto. Las fichas se abren en el navegador. Si usas la IA para hacer la práctica, funciona con tu suscripción de Claude o Codex.</p></details>
+<details><summary>¿Sirve para personas extranjeras?</summary><p>Sí. El kit está pensado especialmente para ellas. Las fichas y la práctica están en portugués. Esta guía también está disponible en inglés y en español.</p></details>
+<details><summary>¿Sirve para el portugués de Portugal?</summary><p>No. El kit es para el portugués de Brasil. Si la fuente lo compara con el portugués de Portugal, la ficha lo indica, como en el caso de la T y la D antes de "i".</p></details>
+<details><summary>¿Por qué el kit no tiene audio?</summary><p>El audio de ejemplo aún está pendiente. Se agregará cuando lo revise una persona que hable portugués de forma nativa. Mientras tanto, en el paso Escuchar puedes oír a un profesor, a un amigo o a alguien en un video.</p></details>
+<details><summary>¿Por qué no aparece la R?</summary><p>La R se pronuncia de muchas formas. Durante la investigación no se pudieron verificar las palabras en un diccionario con transcripciones fonéticas. La R, las vocales abiertas y cerradas y las vocales nasales están previstas en los módulos 5 a 7, que siguen pendientes.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>¿Qué palabra del portugués pronuncias mal con más frecuencia o escuchas pronunciar mal más seguido?</h2>
+<p>El kit Pronunciación del portugués es gratis en inema.club, directo en internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
+<p class="tresv"><a href="https://github.com/inematds/pronuncia-portugues/blob/main/kit/fichas.md" target="_blank" rel="noopener">Las 4 fichas</a><a href="https://github.com/inematds/pronuncia-portugues/blob/main/plano.md" target="_blank" rel="noopener">El plan de los 7 módulos</a><a href="https://github.com/inematds/pronuncia-portugues" target="_blank" rel="noopener">El kit en GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Pronunciación del portugués · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/pronuncia-portugues" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Instrucción copiada.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='pronuncia-portugues-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "x": {
+    "titulo": "A letra X",
+    "opcoes": {"1": "ch (/ʃ/)", "2": "cs (/ks/)", "3": "z (/z/)", "4": "s (/s/)"},
+    "atalhos": {"ch": "1", "cs": "2", "z": "3", "s": "4"},
+    "dica": "Regras do X são tendências; muitas palavras se memorizam. Fonte: pesquisa.md, seção 1.",
+    "itens": [
+      {"palavra": "caixa", "resposta": "1", "nota": "x depois de ditongo"},
+      {"palavra": "peixe", "resposta": "1", "nota": "x depois de ditongo"},
+      {"palavra": "enxame", "resposta": "1", "nota": "x depois de en-"},
+      {"palavra": "xarope", "resposta": "1", "nota": "x no início da palavra"},
+      {"palavra": "táxi", "resposta": "2", "nota": "sem regra clara: memorize"},
+      {"palavra": "sexo", "resposta": "2", "nota": "sem regra clara: memorize"},
+      {"palavra": "fixo", "resposta": "2", "nota": "sem regra clara: memorize"},
+      {"palavra": "axila", "resposta": "2", "nota": "sem regra clara: memorize"},
+      {"palavra": "exame", "resposta": "3", "nota": "ex- + vogal"},
+      {"palavra": "exemplo", "resposta": "3", "nota": "ex- + vogal"},
+      {"palavra": "executar", "resposta": "3", "nota": "ex- + vogal"},
+      {"palavra": "exército", "resposta": "3", "nota": "ex- + vogal"},
+      {"palavra": "próximo", "resposta": "4", "nota": "sem regra clara: memorize"},
+      {"palavra": "máximo", "resposta": "4", "nota": "sem regra clara: memorize"},
+      {"palavra": "auxílio", "resposta": "4", "nota": "som idêntico ao do s"},
+      {"palavra": "trouxe", "resposta": "4", "nota": "exceção: x depois de ditongo soa s; diz-se \"trousse\""}
+    ]
+  },
+  "l": {
+    "titulo": "L no fim da sílaba",
+    "opcoes": {"1": "como o l de \"lata\"", "2": "como um \"u\" ou \"w\""},
+    "atalhos": {"l": "1", "u": "2", "w": "2"},
+    "dica": "Na maior parte do Brasil o l final vira [w]. Exceções: extremo Sul e fala caipira. Fonte: pesquisa.md, seção 7.",
+    "itens": [
+      {"palavra": "Brasil", "resposta": "2", "nota": "l final vira [w] na maior parte do Brasil"},
+      {"palavra": "mal", "resposta": "2", "nota": "l final vira [w] na maior parte do Brasil"},
+      {"palavra": "lata", "resposta": "1", "nota": "l no início da sílaba continua l"},
+      {"palavra": "bola", "resposta": "1", "nota": "l no início da sílaba continua l"}
+    ]
+  }
+}
