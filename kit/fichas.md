@@ -51,7 +51,7 @@ Fonte: `pesquisa.md`, seção 4.
 | leite, onde | "leitchi", "ondji" | aplicação da regra (o "e" final vira /i/) |
 
 - Em Portugal o som é diferente: [pɾɨziˈðẽt(ɨ)] para presidente.
-- A fonte diz que a palatalização começou no Rio e ainda é associada a lá; em "diversos dialetos" (Rio, Bahia). **Não é universal:** quais regiões a evitam, sem fonte confiável encontrada.
+- A fonte diz que a palatalização provavelmente começou no Rio e ainda é associada a lá; em "diversos dialetos" (Rio, Bahia). **Não é universal:** quais regiões a evitam, sem fonte confiável encontrada.
 
 ---
 
